@@ -52,36 +52,42 @@ This platform also provides amount traceability feature, i.e, the donor can be p
 
 Features: Improved Angular CLI Workflow. Speed and Performance. Productivity. Full development story.
 
-### Spring Boot:Spring makes it easy to create Java enterprise applications. It provides everything you need to embrace Java language in an enterprise environment, with support for Groovy and Kotlin as alternative languages on the JVM. Spring Framework 5.1, Spring requires JDK 8+ (Java SE 8+) and provides out-of-the-box support for JDK 11 LTS.
+### Spring Boot:
+Spring makes it easy to create Java enterprise applications. It provides everything you need to embrace Java language in an enterprise environment, with support for Groovy and Kotlin as alternative languages on the JVM. Spring Framework 5.1, Spring requires JDK 8+ (Java SE 8+) and provides out-of-the-box support for JDK 11 LTS.
 
 Features:Create stand-alone Spring applications. Embed Tomcat (no need to deploy WAR files). Provide opinionated 'starter' dependencies to simplify your build configuration. Automatically configure Spring and 3rd party libraries whenever possible. Provide production-ready features such as metrics, health checks and externalized configuration no code generation and no requirement for XML configuration i) Spring Initializr: Bootstrap the application using Spring Initializr.
 
-### KAFKA Apache: Kafka® is a distributed streaming platform.
- Kafka is generally used for two broad classes of applications: Building real-time streaming data pipelines that 
- reliably get data between systems or applications Building real-time streaming applications that transform or 
- react to the streams of data.
+### KAFKA Apache: 
+Kafka® is a distributed streaming platform.
+Kafka is generally used for two broad classes of applications: Building real-time streaming data pipelines that 
+reliably get data between systems or applications Building real-time streaming applications that transform or 
+react to the streams of data.
 
- ZooKeeper: ZooKeeper is a centralized service for maintaining configuration information, naming, providing 
- distributed synchronization, and providing group services.
+### ZooKeeper: 
+ZooKeeper is a centralized service for maintaining configuration information, naming, providing 
+distributed synchronization, and providing group services.
  
- Apache Maven Apache Maven is a software project management and comprehension tool. Based on the concept of a 
- project object model (POM), Maven can manage a project's build, reporting, and documentation from a central 
- piece of information.
+Apache Maven Apache Maven is a software project management and comprehension tool. Based on the concept of a 
+project object model (POM), Maven can manage a project's build, reporting, and documentation from a central 
+piece of information.
 
- Features: Making the build process easy Providing a uniform build system Providing quality project information 
- Providing guidelines for best practices development Allowing transparent migration to new features
+Features: Making the build process easy Providing a uniform build system Providing quality project information 
+Providing guidelines for best practices development Allowing transparent migration to new features
 
-###  Neo4J:It is a graph database.
+###  Neo4J:
+It is a graph database.
+Features: Neo4j’s First Mover Advantage is Connecting Everyone to Graphs Biggest and Most Active Graph 
+Community on the Planet. Highly Performant Read and Write Scalability, Without Compromise High-Performance 
+Thanks to Native Graph Storage & Processing Superb Value for Enterprise and Startup Projects
 
- Features: Neo4j’s First Mover Advantage is Connecting Everyone to Graphs Biggest and Most Active Graph 
- Community on the Planet. Highly Performant Read and Write Scalability, Without Compromise High-Performance 
- Thanks to Native Graph Storage & Processing Superb Value for Enterprise and Startup Projects
+### MongoDB: 
+MongoDB is a general-purpose, document-based, distributed database built for modern application developers and the cloud era. It stores JSON-like documents.
 
-### MongoDB: MongoDB is a general-purpose, document-based, distributed database built for modern application developers and the cloud era. It stores JSON-like documents.
+### DialogFlow:
+DialogFlow is a Google-owned developer of human-computer interaction technologies based on natural language conversations. Give users new ways to interact with your product by building engaging voice and text-based conversational interfaces, such as voice apps and chatbots, powered by AI. Connect with users on your website, mobile app, Google Assistant, Amazon Alexa, Facebook Messenger, and other popular platforms and devices.
 
-### DialogFlow:DialogFlow is a Google-owned developer of human-computer interaction technologies based on natural language conversations. Give users new ways to interact with your product by building engaging voice and text-based conversational interfaces, such as voice apps and chatbots, powered by AI. Connect with users on your website, mobile app, Google Assistant, Amazon Alexa, Facebook Messenger, and other popular platforms and devices.
-
-### MySql:MySQL is free and open-source software under the terms of the GNU General Public License. It is a relational database management system.
+### MySql:
+MySQL is free and open-source software under the terms of the GNU General Public License. It is a relational database management system.
 
 ### AWS(Amazon Web Services):
 Amazon Web Services is a subsidiary of Amazon that provides on-demand cloud computing platforms to individuals, companies, and governments, on a metered pay-as-you-go basis.
@@ -97,9 +103,9 @@ Amazon Web Services is a subsidiary of Amazon that provides on-demand cloud comp
 * Chat Application
 * Recommendation Microserivce
 
-1.Donor Microservice: This service is used for registering donors and display their data in the donor dashboard. All the information about the donor is stored and fetched from MongoDB using this microservice.
+1. Donor Microservice: This service is used for registering donors and display their data in the donor dashboard. All the information about the donor is stored and fetched from MongoDB using this microservice.
 
-2.Recipient Microservice: This service is used for registering recipients and display their data in the recipient dashboard. All the information about the recipient is stored and fetched from MongoDB using this microservice.
+2. Recipient Microservice: This service is used for registering recipients and display their data in the recipient dashboard. All the information about the recipient is stored and fetched from MongoDB using this microservice.
 
 3. Login: This service facilitates both donor and recipient login. As soon as the users' log in their dashboard is displayed.
 
