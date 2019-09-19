@@ -34,6 +34,7 @@ Recipient service initially performs the registration functionality. It gets the
 Donation Service performs the acknowledgment of the donation from the donors. It receives the details of a donation for a particular cause involving a particular recipient from a specific donor through kafka and sends it back to the recommendation service which in turn stores it in its neo4j database.
 
 ## Notification Service:
+Notification Service sends email, thanking the donor upon successful donation.
 
 ## Cause Service:
 Cause service can save cause and conduct nlp search based on cause name. It has causeName, causeDescription, receiverId, donorId,location,timestamp and amount. This data is published through kafka and uses mongodb to store the data. The end point is "cause". 
