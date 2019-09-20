@@ -2,7 +2,7 @@ Welcome to the Ibm-wave8-fund-a-cause wiki!
 
 
 DESCRIPTION: 
-Fund A Cause is a top fundraising platform that allows individuals and nonprofit organizations alike to raise funds for a cause. Individuals and organizations can capitalize on their online networks and effortlessly acquire a larger reach to help increase donations and support causes.This site can be used for personal fundraising to cover medical expenses,natural calamities,education etc.The platform should be able to give appropriate recommendations of the top trending causes.
+Fund A Cause is a fundraising platform that allows individuals and nonprofit organizations alike to raise funds for a cause. Individuals and organizations can capitalize on their online networks and effortlessly acquire a larger reach to help increase donations and support causes.This site can be used for personal fundraising to cover medical expenses,natural calamities,education etc.The platform should be able to give appropriate recommendations of the top trending causes.
 
 1. REGISTRATION:
  *  Donor Registration
