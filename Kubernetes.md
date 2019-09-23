@@ -6,8 +6,7 @@ Kubernetes is a portable, extensible, open-source platform for managing containe
 * Services
 * Volume
 * Namespaces
-
-## n addition, Kubernetes contains a number of higher-level abstractions called Controllers. Controllers build upon the basic objects, and provide additional functionality and convenience features.
+ and addition, Kubernetes contains a number of higher-level abstractions called Controllers. Controllers build upon the basic objects, and provide additional functionality and convenience features.
  They include:
 * ReplicaSet
 * Deployment
